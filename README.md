@@ -8,7 +8,7 @@ Curso 2026/2027 · Game_or_Sim Jam 26/27
 | Nombre completo | Usuario GitHub |
 |---|---|
 | Alberto Mora Gárate | [@amorag44](https://github.com/amorag44) |
-| Pedro de Soto | — |
+| Pedro de Soto | [@psoto212](https://github.com/psoto212) |
 
 ---
 
